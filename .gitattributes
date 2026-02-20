@@ -1,0 +1,3 @@
+# Force Unix line endings for shell scripts and configs (prevents CRLF issues on Kali)
+*.sh text eol=lf
+*.conf text eol=lf
